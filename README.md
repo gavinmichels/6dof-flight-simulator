@@ -1,1 +1,1 @@
-# 6dof-flight-simulator
+# 6DOF Flight Simulator
