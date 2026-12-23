@@ -1,0 +1,3 @@
+struct SimulationConstants {
+    // Simulation Constants
+};
